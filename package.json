@@ -36,11 +36,11 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "https://github.com/closedclaw/closedclaw.git"
+        "url": "git+https://github.com/closed-claw/closedclaw.git"
     },
-    "homepage": "https://github.com/closedclaw/closedclaw#readme",
+    "homepage": "https://github.com/closed-claw/closedclaw#readme",
     "bugs": {
-        "url": "https://github.com/closedclaw/closedclaw/issues"
+        "url": "https://github.com/closed-claw/closedclaw/issues"
     },
     "engines": {
         "node": ">=20.0.0"
